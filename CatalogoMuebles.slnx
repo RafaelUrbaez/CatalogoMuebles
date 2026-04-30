@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CatalogoMuebles.Core/CatalogoMuebles.Core.csproj" Id="6e4f73d2-9826-4718-b989-c6b93530c63f" />
+  <Project Path="CatalogoMuebles.Data/CatalogoMuebles.Data.csproj" Id="6827c480-0df8-402c-868d-77db9183b319" />
+  <Project Path="CatalogoMuebles.Infrastructure/CatalogoMuebles.Infrastructure.csproj" Id="ed37cee8-496a-43f5-966c-473b554bcf71" />
+  <Project Path="CatalogoMuebles/CatalogoMuebles.Web.csproj" />
+</Solution>
