@@ -8,4 +8,8 @@
     <UserSecretsId>f1d0782e-bbf7-47ce-adcf-bbcc2df7e1de</UserSecretsId>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\CatalogoMuebles.Data\CatalogoMuebles.Data.csproj" />
+  </ItemGroup>
+
 </Project>
